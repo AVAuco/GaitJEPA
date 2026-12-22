@@ -11,6 +11,7 @@ authors:
   - family-names: "Munoz-Salinas"
     given-names: "Rafael"
     orcid: "https://orcid.org/0000-0002-8773-8571"
+version: "0.1.0"    
 conference:
   name: "IEEE International Joint Conference on Biometrics (IJCB)"
   year: 2026
@@ -24,3 +25,23 @@ keywords:
   - "joint-embedding predictive architecture"
   - "biometrics"
   - "computer vision"
+
+preferred-citation:
+  type: conference-paper
+  title: "GaitJEPA: How far can we go with JEPA on binary silhouettes for gait recognition?"
+  authors:
+    - family-names: "Marin-Jimenez"
+      given-names: "Manuel J."
+      orcid: "https://orcid.org/0000-0001-9294-6714"
+    - family-names: "Jimenez-Velasco"
+      given-names: "Isabel"
+      orcid: "https://orcid.org/0000-0003-1120-2874"
+    - family-names: "Munoz-Salinas"
+      given-names: "Rafael"
+      orcid: "https://orcid.org/0000-0002-8773-8571"
+  collection-title: "2026 IEEE International Joint Conference on Biometrics (IJCB)"
+  year: 2026
+  start: 1
+  end: 9
+  doi: "10.1109/IJCB69177.2026.11800909"
+  url: "https://doi.org/10.1109/IJCB69177.2026.11800909"
