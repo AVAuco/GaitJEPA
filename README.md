@@ -88,6 +88,7 @@ For questions about the paper or academic collaborations, please contact the aut
   title={GaitJEPA: How Far Can We Go with JEPA on Binary Silhouettes for Gait Recognition?},
   author={Marin-Jimenez, Manuel J. and Jimenez-Velasco, Isabel and Muñoz-Salinas, Rafael},
   booktitle={2026 IEEE International Joint Conference on Biometrics (IJCB)},
-  year={2026}
+  year={2026},
+  doi={10.1109/IJCB69177.2026.11800909}
 }
 ```
