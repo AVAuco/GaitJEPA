@@ -113,6 +113,7 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
   title={GaitJEPA: How far can we go with JEPA on binary silhouettes for gait recognition?},
   author={Marin-Jimenez, Manuel J. and Jimenez-Velasco, Isabel and Munoz-Salinas, Rafael},
   booktitle={IEEE International Joint Conference on Biometrics (IJCB)},
-  year={2026}
+  year={2026},
+  doi={10.1109/IJCB69177.2026.11800909}
 }
 ```
