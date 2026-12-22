@@ -12,9 +12,6 @@ authors:
     given-names: "Rafael"
     orcid: "https://orcid.org/0000-0002-8773-8571"
 version: "0.1.0"    
-conference:
-  name: "IEEE International Joint Conference on Biometrics (IJCB)"
-  year: 2026
 date-released: 2026-09-16
 url: "https://github.com/AVAuco/gaitjepa"
 repository-code: "https://github.com/AVAuco/gaitjepa"
